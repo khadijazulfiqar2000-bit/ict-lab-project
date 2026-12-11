@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>student productivity dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <!-- navigation -->
   <nav class="navbar">
     <div>Study<span>Hub</span></div>
     <ul>
-      <li><a>Home</a></li>
-      <li><a>Tasks</a></li>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#tasks">Tasks</a></li>
       <li><a>Timer</a></li>
       <li><a>GPA</a></li>
       <li><a>Quote</a></li>
@@ -20,7 +21,7 @@
     <p>Made by <b>DijaXpranchal</b></p>
   </nav>
  <!-- H0ME -->
-  <header>
+  <header id="home">
       <h1>Student Productivity Dashboard</h1>
       <p>Plan your tasks, focus with a timer, and track your GPA.</p>
       <div>
@@ -29,7 +30,21 @@
         <div><b>--</b><small>Last GPA</small></div>
       </div>
     </header>
-  <div>
+   <main>
+      <!--To d0 LIST -->
+      <section id="tasks">
+        <h2>To-Do List</h2>
+        <div >
+          <input type="text" placeholder="Type a task and press Enter..." >
+          <button class="btn">Add Task</button>
+          <ul>
+      </ul>
+        </div>
+        <p ></p>
+        <p >Total: 0 | Pending: 0 | Done: 0</p>        
+      </section>
+
+    </main>
     <footer>DijaXpranchal</footer>
   </div>
 </body>
