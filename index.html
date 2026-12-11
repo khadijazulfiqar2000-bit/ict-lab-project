@@ -13,10 +13,10 @@
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#tasks">Tasks</a></li>
-      <li><a>Timer</a></li>
-      <li><a>GPA</a></li>
-      <li><a>Quote</a></li>
-      <li><a>Feedback</a></li>
+      <li><a href="#timer">Timer</a></li>
+      <li><a href="#gpa">GPA</a></li>
+      <li><a href="#quote">Quote</a></li>
+      <li><a href="#contact">Feedback</a></li>
     </ul>
     <p>Made by <b>DijaXpranchal</b></p>
   </nav>
@@ -35,10 +35,9 @@
       <section id="tasks">
         <h2>To-Do List</h2>
         <div >
-          <input type="text" placeholder="Type a task and press Enter..." >
-          <button class="btn">Add Task</button>
-          <ul>
-      </ul>
+          <input type="text" id="taskInput" placeholder="Type a task and press Enter..." >
+          <button class="btn" onclick=addTask()>Add Task</button>
+          <ul id="taskList"></ul>
         </div>
         <p ></p>
         <p >Total: 0 | Pending: 0 | Done: 0</p>        
@@ -47,5 +46,7 @@
     </main>
     <footer>DijaXpranchal</footer>
   </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
