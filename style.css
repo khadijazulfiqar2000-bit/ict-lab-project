@@ -48,3 +48,25 @@ button{
  button:hover{
     background-color: #de354f;
  }
+#task-list{
+    list-style: none;
+    padding: 0;
+}
+#tasklist li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #5a4a4d;
+    border-radius: 6px;
+}
+#taskList li.done span{
+    text-decoration: line-through;
+    color: #b5a9ab;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    color: #b5a9ab;
+}
