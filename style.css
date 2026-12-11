@@ -2,6 +2,7 @@ body{
     font-family: Arial,sans-serif;
     background-color: #1a1214;
     color:#f5f2f0;
+    margin: 0;
 }
 nav{
     background-color: #2d1d20;
@@ -18,3 +19,32 @@ nav a{
     color: #e5c17b;
     text-decoration: none;
 }
+nav a:hover{
+    color:#ffffff;
+}
+#home{
+    text-align: center;
+    padding: 40px 20px;
+}
+#tasks{
+    width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #e5c17b;
+    border-radius: 10px;
+}
+input{
+    width: 70%;
+    padding: 8px;
+}
+button{
+    padding: 8px 16px;
+    background-color: #c92a42;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ button:hover{
+    background-color: #de354f;
+ }
