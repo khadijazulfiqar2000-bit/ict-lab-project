@@ -43,6 +43,9 @@ document.getElementById("taskCounter").innerHTML =
 
 var secondsLeft = 25 * 60;
 var timerId = null;
+var onBreak = false;
+var sessions = 0;
+var isFresh = true;
 
 function showTime() {
   var m = Math.floor(secondsLeft / 60);
@@ -53,9 +56,35 @@ function showTime() {
 
   document.getElementById("timerDisplay").innerHTML = m + ":" + s
 }
+function setMode(isBreak) {
+  var mins;
+  onBreak = isBreak;
+  if (isBreak) {
+    mins = Number(document.getElementById"breakMinutes").value);
+  } else {
+    mins = Number(document.getElementById("studyMinute").value);
+  }
+  if (mins <= 0) {
+    if (isBreak) { mins = 10; } else { mins = 25; }
+  }
+  secondsLeft = mins * 60;
+  if (isBreak {
+    document.getElementById("timerMode").innerHTML = "Break Time";
+  } else {
+    document.getElementById("timerMode").innerHTML = "Study Session";
+  }
+  isFresh = true;
+  showTime();
+}
 
 function startTimer() {
   if (timerId !== null) { return; }
+  timerId = setInterval(tick, 1000;
+  {
+    setMode(onBreak);
+    isFresh = false;
+  }
+  document.getElementById("timerMsg").innerHTML = "";
   timerId = setInterval(tick, 1000;
 }
 
@@ -65,6 +94,16 @@ function tick() {
 
   if (secondsLeft <= 0) {
     pauseTimer();
+  var msg = document.getElementById("timerMsg");
+    if (onBreak) {
+      msg.innerHTML = "Break over! Ready for the next study session.";
+      setMode(false);
+    } else {
+      sessions++;
+      document.getElementById("sessionCount").innerHTML = "Sessions completed: " + session;
+      msg.innerHTML = "Great work! Time for a break.";
+      setMode(true);
+    }
   }
 }
 
@@ -75,6 +114,11 @@ function pauseTimer() {
 
 function resetTimer() {
   pauseTimer();
-  secondsLeft = 25 * 60;
-  showTime();
+  setMode(onBreak);
+  document.getElementById("timerMsg").innerHTML = "";
+}
+function startBreak() {
+  pauseTimer();
+  setMode(true);
+  startTimer();
 }
