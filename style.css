@@ -355,3 +355,12 @@ footer{
     border-top: 1px solid rgba(229, 193, 123, 0.2); 
     font-size: 14px;
 }
+
+@media (max-width: 700px) {
+  .navbar { flex-direction: column; gap: 10px; padding: 12px; }
+  .navbar ul { flex-wrap: wrap; justify-content: center; }
+  .hero h1 { font-size: 28px; }
+  .stats { flex-direction: column; }
+  .clock { font-size: 54px; }
+  table, thead, tbody, tr, th, td { font-size: 13px; }
+}
