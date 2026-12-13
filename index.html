@@ -82,6 +82,49 @@
         <p id="timerMsg" class="msg"></p>
         <p class="counter" id="sessionCount">Sessions completed: 0</p>
       </section>
+      
+     <!-- GPA -->
+      <section id="gpa" class="card">
+        <h2>GPA Calculator</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Course Name</th><th>Credit Hours</th><th>Marks (0-100)</th><th>Grade</th></tr>
+            </thead>
+            <tbody id="gpaBody">
+              <tr>
+                <td><input type="text" id="cName1" placeholder="Course 1"></td>
+                <td><input type="number" id="cCredit1" min="1" max="4" placeholder="3"></td>
+                <td><input type="number" id="cMarks1" min="0" max="100" placeholder="85"></td>
+                <td class="gradeCell" id="cGrade1">-</td>
+              </tr>
+              <tr>
+                <td><input type="text" id="cName2" placeholder="Course 2"></td>
+                <td><input type="number" id="cCredit2" min="1" max="4" placeholder="3"></td>
+                <td><input type="number" id="cMarks2" min="0" max="100" placeholder="85"></td>
+                <td class="gradeCell" id="cGrade2">-</td>
+              </tr>
+              <tr>
+                <td><input type="text" id="cName3" placeholder="Course 3"></td>
+                <td><input type="number" id="cCredit3" min="1" max="4" placeholder="3"></td>
+                <td><input type="number" id="cMarks3" min="0" max="100" placeholder="85"></td>
+                <td class="gradeCell" id="cGrade3">-</td>
+              </tr>
+              <tr>
+                <td><input type="text" id="cName4" placeholder="Course 4"></td>
+                <td><input type="number" id="cCredit4" min="1" max="4" placeholder="3"></td>
+                <td><input type="number" id="cMarks4" min="0" max="100" placeholder="85"></td>
+                <td class="gradeCell" id="cGrade4">-</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="row">
+          <button class="btn" onclick="calculateGpa()">Calculate GPA</button>
+          <button class="btn red" onclick="resetGPA()">Clear</button>
+        </div>
+        <div id="gpaResult" class="result"></div>
+      </section>
 
     </main>
     <footer>DijaXPranchal</footer>
