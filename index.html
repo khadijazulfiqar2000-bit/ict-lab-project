@@ -17,7 +17,6 @@
 <!-- navigation -->
   <nav class="navbar">
    <div class="logo">Study<span>Hub</span></div>
-    <div>Study<span>Hub</span></div>
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#tasks">Tasks</a></li>
@@ -37,9 +36,9 @@
       <h1>Student Productivity Dashboard</h1>
       <p class="sub">Plan your tasks, focus with a timer, and track your GPA.</p>
       <div class="stats">
-        <div class="stat"><b id="statTotal"><b>0</b><small>Total tasks</small></div>
-        <div class="stat"><b id="statDone"><b>0</b><small>Completed</small></div>
-        <div class="stat"><b id="statGpa"><b>--</b><small>Last GPA</small></div>
+        <div class="stat"><b id="statTotal">0</b><small>Total tasks</small></div>
+        <div class="stat"><b id="statDone">0</b><small>Completed</small></div>
+        <div class="stat"><b id="statGpa">--</b><small>Last GPA</small></div>
       </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
     </header>
 
@@ -50,8 +49,7 @@
         <div class="row">
           <input type="text" id="taskInput" placeholder="Type a task and press Enter..."
           onkeydown="checkEnter(event)">
-          <button class="btn" onclick=addTask()>Add Task</button>
-          <ul id="taskList"></ul>
+          <button class="btn" onclick="addTask"()>Add Task</button>
         </div>
         <p id="taskMsg" class="msg"></p>
         <p class="counter" id="taskCounter">Total: 0 | Pending: 0 | Done: 0</p> 
@@ -120,7 +118,7 @@
           </table>
         </div>
         <div class="row">
-          <button class="btn" onclick="calculateGpa()">Calculate GPA</button>
+          <button class="btn" onclick="calculateGPA()">Calculate GPA</button>
           <button class="btn red" onclick="resetGPA()">Clear</button>
         </div>
         <div id="gpaResult" class="result"></div>
@@ -132,6 +130,25 @@
         <blockquote id="quoteText"></blockquote>
         <p id="quoteAuthor" class="author"></p>
         <button class="btn" onclick="newQuote()">New Quote</button>
+      </section>
+     
+            <!--FEEDBACK-->
+      <section id="contact" class="card">
+        <h2>Feedback</h2>
+        <div>
+          <label>Name</label>
+          <input type="text" id="fName" placeholder="Your name">
+          <label>Email</label>
+          <input type="email" id="fEmail" placeholder="you@example.com">
+          <label>Feedback about</label>
+          <select id="fType">
+            <option>Tasks</option><option>Timer</option><option>GPA Calculator</option><option>Design</option>
+          </select>
+          <label>Message</label>
+          <textarea id="fMsg" rows="3" placeholder="Write your feedback..."></textarea>
+          <button class="btn" onclick="sendFeedback()">Submit</button>
+        </div>
+        <p id="feedbackMsg" class="msg"></p>
       </section>
 
     </main>

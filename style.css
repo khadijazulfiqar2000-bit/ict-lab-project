@@ -1,33 +1,14 @@
+ *{
+  box-sizing: border-box; margin: 0;
+            padding: 0;  }
 body{
-    font-family: Arial,sans-serif;
+    font-family:'Segoe UI', system-ui, -apple-system, Arial,sans-serif;
     background-color: #1a1214;
     background: linear-gradient(135deg, #120e0f, #24191b);
     background-attachment: fixed;
     line-height: 1.6;
     color:#f5f2f0;
     margin: 0;
-}
-
-nav{
-    background-color: #2d1d20;
-    padding: 15px;
-}
-
-nav ul{
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    gap: 20px;
-}
-
-nav a{
-    color: #e5c17b;
-    text-decoration: none;
-}
-
-nav a:hover{
-    color:#ffffff;
 }
 
 .navbar {
@@ -71,11 +52,6 @@ nav a:hover{
     border-radius: 10px;
 }
 
-input{
-    width: 70%;
-    padding: 8px;
-}
-
 button{
     padding: 8px 16px;
     background-color: #c92a42;
@@ -95,7 +71,7 @@ button{
   gap: 8px;
 }
 
-logo span { color: #f5f2f0; }
+.logo span { color: #f5f2f0; }
 
 .hero { 
   text-align: center; 
@@ -233,7 +209,7 @@ label { font-size: 13.5px; color: #b5a9ab; }
   transition: all 0.25s ease;
 }
 
- button:hover{
+ .btn:hover{
     background: linear-gradient(135deg, #de354f 0%, #b02036 100%);
     transform: translateY(-2px); 
     box-shadow: 0 6px 22px rgba(201, 42, 66, 0.65);
@@ -280,20 +256,20 @@ label { font-size: 13.5px; color: #b5a9ab; }
   box-shadow: 0 6px 20px rgba(184, 41, 61, 0.55);
 }
 
-#task-list{
+#taskList{
     list-style: none;
     padding: 0;
     margin-top: 12px;
 }
 
-#tasklist li{
+#taskList li{
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    padding: 10px;
-    margin-bottom: 8px;
-    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border-radius: 10px;
     background: rgba(16, 13, 14, 0.75); 
     border: 1px solid rgba(229, 193, 123, 0.15);
     border-left: 4px solid #c92a42;
@@ -306,8 +282,7 @@ label { font-size: 13.5px; color: #b5a9ab; }
 }
 
 #taskList li.done span{
-    text-decoration: line-through;
-    color: #b5a9ab;
+    text-decoration: line-through; color: #b5a9ab;
 }
 
 .small { padding: 6px 14px; font-size: 13px; border-radius: 8px; }
@@ -363,6 +338,10 @@ td { padding: 6px 8px; border-bottom: 1px solid rgba(229, 193, 123, 0.15); }
 td input { margin: 4px 0; }
 .gradeCell { font-weight: bold; color: #e5c17b; text-align: center; }
 
+.result {
+  margin-top: 16px; padding: 18px; border-radius: 12px; text-align: center;
+  background: rgba(184, 41, 61, 0.16); border: 1px dashed #e5c17b;
+}
 .result:empty { display: none; }
 .result .big { font-size: 42px; font-weight: bold; color: #e5c17b; }
 
@@ -371,7 +350,7 @@ blockquote { font-size: 21px; font-style: italic; margin: 10px 0; color: #f5f2f0
 
 footer{
     text-align: center;
-    padding: 20px;
+    padding: 25px;
     color: #b5a9ab;
     border-top: 1px solid rgba(229, 193, 123, 0.2); 
     font-size: 14px;
